@@ -7,8 +7,8 @@
 
 
 
-![image](https://github.com/user-attachments/assets/0f98d2e3-80eb-4b4c-8d37-27dd8ab62416)
-
+[![image](https://github.com/user-attachments/assets/0f98d2e3-80eb-4b4c-8d37-27dd8ab62416)
+](https://barionleg.github.io/ABC_ub_particles/)
 
 *[www.praat.org Дро.тААЯR](http://www.praat.org/)*  *მელოდია mелодия*
 
