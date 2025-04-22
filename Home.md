@@ -4,7 +4,7 @@
 PRAAT WIKI RAR
 
 
-*[www.praat.org Дро.тААЯR](http://www.praat.org/) melodiA*
+*[www.praat.org Дро.тААЯR](http://www.praat.org/)*  *მელოდია mелодия*
 
 https://aibolem.github.io/praat/generate/Unicode/UnicodeData%20File%20Format.html
 
