@@ -3,6 +3,11 @@
 
 
 
+https://github.com/aibolem/praat/releases/tag/v6.4.24
+
+![image](https://github.com/user-attachments/assets/bba2e9e6-f0aa-4f8f-9ca0-6011ba2f2d8c)
+
+
 # Praat: doing phonetics by computer
 
 Welcome to Praat! Praat is a speech analysis tool used for doing phonetics by computer.
