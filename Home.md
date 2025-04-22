@@ -2,6 +2,15 @@
 ](https://github.com/aibolem/praat/wiki/Home)
 
 
+https://aibolem.github.io/praat/generate/Unicode/UnicodeData%20File%20Format.html
+
+![image](https://github.com/user-attachments/assets/9a5757d1-1838-4de2-8d1e-3ca7d28d4296)
+
+https://aibolem.github.io/praat/generate/Unicode/UAX%20%2344%20Unicode%20Character%20Database.html
+
+![image](https://github.com/user-attachments/assets/17be155b-d84e-4037-a39a-309bbd80540d)
+
+https://aibolem.github.io/praat/generate/Unicode/gen-unicode-ctype.c.html
 
 https://github.com/aibolem/praat/releases/tag/v6.4.24
 
