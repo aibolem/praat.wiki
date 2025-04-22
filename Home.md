@@ -1,5 +1,5 @@
-Welcome to the praat wiki!
-
+[Welcome to the praat wiki!
+](https://github.com/aibolem/praat/wiki/Home)
 
 
 
