@@ -1,7 +1,7 @@
 [Welcome to the praat wiki!
 ](https://github.com/aibolem/praat/wiki/Home)
 
-PRAAT WIKI RAR
+[PRAAT WIKI RAR](https://github.com/aibolem/praat/releases/download/v6.4.24/praat6427_wiki.rar)
 
 ![image](https://github.com/user-attachments/assets/0f98d2e3-80eb-4b4c-8d37-27dd8ab62416)
 
