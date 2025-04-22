@@ -1,6 +1,10 @@
 [Welcome to the praat wiki!
 ](https://github.com/aibolem/praat/wiki/Home)
 
+PRAAT WIKI RAR
+
+
+*[www.praat.org Дро.тААЯR](http://www.praat.org/)*
 
 https://aibolem.github.io/praat/generate/Unicode/UnicodeData%20File%20Format.html
 
