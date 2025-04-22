@@ -1,7 +1,17 @@
 [Welcome to the praat wiki!
 ](https://github.com/aibolem/praat/wiki/Home)
 
+
+
 [PRAAT WIKI RAR](https://github.com/aibolem/praat/releases/download/v6.4.24/praat6427_wiki.rar)
+
+![image](https://github.com/user-attachments/assets/294f6ead-22b2-4de8-9650-c90a80f190f3)
+
+[DAVId Weenink](https://www.fon.hum.uva.nl/david/)
+
+![image](https://github.com/user-attachments/assets/b7a4f7ed-a558-4062-800f-a0958a310b01)
+
+[PAUL Boersma](https://www.fon.hum.uva.nl/paul/)
 
 ![image](https://github.com/user-attachments/assets/0f98d2e3-80eb-4b4c-8d37-27dd8ab62416)
 
